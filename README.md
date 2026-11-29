@@ -18,8 +18,9 @@
 | 4 | [Flowchart](lessons/04-flowchart) | [يوتيوب](https://youtu.be/K_OvxoXEeGk) | لا |
 | 5 | [Pseudocode](lessons/05-pseudocode) | [يوتيوب](https://youtu.be/qIZgCwMRMjI) | لا |
 | 6 | [Programming Languages & Source Code](lessons/06-programming-languages) | [يوتيوب](https://youtu.be/nDNcmwz5jqo) | لا |
+| 7 | [Compiler vs Interpreter](lessons/07-compiler-vs-interpreter) | [يوتيوب](https://youtu.be/4h6ZdvRozNU) | لا |
 
-الدرس الجاي: Compiler vs Interpreter.
+الدرس الجاي: Variables و Data Types.
 
 ## إزاي تستخدم الريبو
 
