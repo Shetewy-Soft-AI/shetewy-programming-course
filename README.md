@@ -1,6 +1,6 @@
 # أساسيات البرمجة | Programming Fundamentals
 
-كورس برمجة من الصفر بالعربي المصري على قناة [Shetewy | Soft | AI](https://www.youtube.com/channel/UCXvUgmgFQgakKkluR7Dvdwg)، مناسب للمبتدئين من سن 13 سنة وطالع.
+كورس برمجة من الصفر بالعربي المصري على قناة [Shetewy | Soft | AI](https://www.youtube.com/channel/UCXvUgmgFQgakKkluR7Dvdwg).
 
 الريبو ده بيتحدث مع كل درس: ملخص الدرس، التمرين، وأي كود بيتكتب في الدرس.
 
