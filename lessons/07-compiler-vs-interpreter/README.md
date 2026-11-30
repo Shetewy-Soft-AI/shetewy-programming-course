@@ -15,6 +15,6 @@
 ## التمرين
 أسئلة تطبيقية على الفرق بين الـ Compiler والـ Interpreter، موجودة في آخر الفيديو.
 
-الدرس الجاي: Variables و Data Types.
+الدرس الجاي: Variables و Data Types: https://youtu.be/WjxLt3PiPVc
 
 الدرس ده من غير كود نشغله.
