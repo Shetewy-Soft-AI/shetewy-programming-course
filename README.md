@@ -19,8 +19,9 @@
 | 5 | [Pseudocode](lessons/05-pseudocode) | [يوتيوب](https://youtu.be/qIZgCwMRMjI) | لا |
 | 6 | [Programming Languages & Source Code](lessons/06-programming-languages) | [يوتيوب](https://youtu.be/nDNcmwz5jqo) | لا |
 | 7 | [Compiler vs Interpreter](lessons/07-compiler-vs-interpreter) | [يوتيوب](https://youtu.be/4h6ZdvRozNU) | لا |
+| 8 | [Variables & Data Types](lessons/08-variables-data-types) | [يوتيوب](https://youtu.be/WjxLt3PiPVc) | لا |
 
-الدرس الجاي: Variables و Data Types.
+الدرس الجاي: Operators و Conditions.
 
 ## إزاي تستخدم الريبو
 
