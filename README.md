@@ -20,8 +20,9 @@
 | 6 | [Programming Languages & Source Code](lessons/06-programming-languages) | [يوتيوب](https://youtu.be/nDNcmwz5jqo) | لا |
 | 7 | [Compiler vs Interpreter](lessons/07-compiler-vs-interpreter) | [يوتيوب](https://youtu.be/4h6ZdvRozNU) | لا |
 | 8 | [Variables & Data Types](lessons/08-variables-data-types) | [يوتيوب](https://youtu.be/WjxLt3PiPVc) | لا |
+| 9 | [Operators & Conditions](lessons/09-operators-conditions) | [يوتيوب](https://youtu.be/8l6Bl_epbt4) | أيوه |
 
-الدرس الجاي: Operators و Conditions.
+الدرس الجاي: Loops و Functions.
 
 ## إزاي تستخدم الريبو
 
