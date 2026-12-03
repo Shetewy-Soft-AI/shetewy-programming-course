@@ -21,7 +21,7 @@
 | 7 | [Compiler vs Interpreter](lessons/07-compiler-vs-interpreter) | [يوتيوب](https://youtu.be/4h6ZdvRozNU) | لا |
 | 8 | [Variables & Data Types](lessons/08-variables-data-types) | [يوتيوب](https://youtu.be/WjxLt3PiPVc) | لا |
 | 9 | [Operators & Conditions](lessons/09-operators-conditions) | [يوتيوب](https://youtu.be/8l6Bl_epbt4) | أيوه |
-| 10 | [Loops & Functions](lessons/10-loops-functions) | [يوتيوب](https://youtu.be/f4t_Ml6F0CM) | أيوه |
+| 10 | [Loops & Functions](lessons/10-loops-functions) | [يوتيوب](https://youtu.be/f4t_MI6F0CM) | أيوه |
 
 المرحلة الجاية: أساسيات بايثون (من الدرس 11).
 
